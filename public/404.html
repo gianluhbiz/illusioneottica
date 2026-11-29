@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagina non trovata · Illusione Ottica</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; margin: 0; }
+      body {
+        min-height: 100svh; display: grid; place-items: center; text-align: center;
+        background: #141414; color: #f2efe9; padding: 2rem;
+        font-family: "Figtree", ui-sans-serif, system-ui, sans-serif;
+      }
+      .n { font-size: clamp(8rem, 30vw, 22rem); line-height: .8; letter-spacing: -.06em; filter: blur(14px);
+        animation: focus 1.4s cubic-bezier(.23,1,.32,1) .3s forwards; }
+      h1 { font-weight: 400; letter-spacing: -.03em; font-size: clamp(2rem, 4vw, 3.25rem); margin-top: 2.5rem; }
+      p { opacity: .7; margin-top: 1rem; }
+      a { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0 1.5rem; margin-top: 2.5rem;
+        border-radius: 999px; background: #f2efe9; color: #141414; text-decoration: none; font-weight: 500;
+        transition: transform 160ms cubic-bezier(.23,1,.32,1); }
+      a:active { transform: scale(.97); }
+      @keyframes focus { to { filter: blur(0); } }
+      @media (prefers-reduced-motion: reduce) { .n { animation: none; filter: none; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="n" aria-hidden="true">404</div>
+      <h1>Questa pagina è fuori fuoco.</h1>
+      <p>Il file che cerchi non esiste o è stato spostato.</p>
+      <a href="/">Torna alla home</a>
+    </main>
+  </body>
+</html>
